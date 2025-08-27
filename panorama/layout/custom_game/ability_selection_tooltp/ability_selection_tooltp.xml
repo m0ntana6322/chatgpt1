@@ -1,0 +1,19 @@
+<!-- xml reconstructed by Source 2 Viewer 14.1.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.css" />
+		<include src="s2r://panorama/layout/custom_game/ability_selection_tooltp/ability_selection_tooltp.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/layout/custom_game/scripts/util.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/ability_selection_tooltp/ability_selection_tooltp.vjs_c" />
+	</scripts>
+	<Panel class="ability_selection_tooltp" hittest="true" acceptsfocus="true" hittestchildren="true">
+		<Panel class="AbilitySelectionHeader">
+			<Label text="#SporeEditor_ChooseAbility" />
+		</Panel>
+		<Panel class="AbilitySelectionBody">
+			<Panel class="AbilitySelectionList" id="AbilitySelectionList" />
+		</Panel>
+	</Panel>
+</root>

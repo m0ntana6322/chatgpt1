@@ -1,0 +1,35 @@
+<!-- xml reconstructed by Source 2 Viewer 14.1.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.css" />
+		<include src="s2r://panorama/layout/custom_game/shop_tooltip/shop_tooltip.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/layout/custom_game/shop_tooltip/shop_tooltip.vjs_c" />
+	</scripts>
+	<Panel class="shop_tooltip" hittest="false" hittestchildren="false" ontooltiploaded="UpdateTooltip()">
+		<Panel class="StatsPanel" id="StatsPanel">
+			<Panel style="flow-children:down;width:100%;" id="BonusesChild">
+				<Panel class="statsHeader">
+					<Label text="#SporeEditor_bonuses" />
+				</Panel>
+				<Panel class="StatsList" id="StatsList" />
+			</Panel>
+			<Panel style="flow-children:down;width:100%;" id="EffectsChild">
+				<Panel class="statsHeader">
+					<Label text="#SporeEditor_bonuses_effects" />
+				</Panel>
+				<Panel class="EffectsList" id="EffectsList" />
+			</Panel>
+			<Panel style="flow-children:down;width:100%;" id="AbilitiesChild">
+				<Panel class="statsHeader">
+					<Label text="#SporeEditor_bonuses_abilities" />
+				</Panel>
+				<Panel class="AbilitiesList" id="AbilitiesList" />
+			</Panel>
+			<Panel class="ReachLevelNeed" id="ReachLevelNeed">
+				<Label id="ReachLevelNeedText" text="Example text" />
+			</Panel>
+		</Panel>
+	</Panel>
+</root>

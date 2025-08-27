@@ -1,0 +1,21 @@
+CustomNetTables List
+
+editor_data
+-- editor_abilities_type - Какие способности ультимативные, а какие стандартные
+-- PlayersOnEditor - Кто находится в режиме редактирования
+
+player_abilities
+-- player_abilities_list_current_(id) - Какие способности выставил игрок
+-- player_abilities_list_(id) - Какие способности есть у игрока
+
+kills_skeleton
+-- tostring(id) - Какое количество киллов сейчас + должно быть для полоски
+
+player_items
+-- tostring(id) - Купленные предметы игрока (ВАЖНО ОПТИМИЗИРОВАТЬ)
+
+spore_items
+-- items_info_(id) - Вся полная информация о предметах игрока
+-- items_list_(id) - Список предметов игрока для покупки в слотах
+-- items_hidden_(id) - Какие предметы у игрока скрыты
+-- items_info_price_(id) - Новые цены для предметов

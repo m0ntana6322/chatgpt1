@@ -1,0 +1,789 @@
+"DOTAUnits"
+{
+    "npc_dota_editor_camera"
+	{
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/development/invisiblebox.vmdl"
+		"SoundSet"					"Creep_Bad_Range"
+		"ModelScale" 				"1"
+		"Level"						"5"
+		"ArmorPhysical"				"0"
+		"MagicalResistance"			"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_RANGED_ATTACK"
+		"AttackDamageMin"			"21"
+		"AttackDamageMax"			"26"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"AttackRate"				"1"
+		"AttackAnimationPoint"		"0.5"
+		"AttackAcquisitionRange"	"600"
+		"AttackRange"				"500"
+		"ProjectileModel"			"particles/base_attacks/ranged_badguy.vpcf"
+		"ProjectileSpeed"			"900"
+		"BoundsHullName"			"DOTA_HULL_SIZE_SMALL"
+		"RingRadius"				"45"
+		"HealthBarOffset"			"150"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"325"
+		"MovementTurnRate"			"0.5"
+		"StatusHealth"				"1"
+		"StatusHealthRegen"			"0"
+		"StatusMana"				"1"
+		"StatusManaRegen"			"0"
+		"TeamName"					"DOTA_TEAM_BADGUYS"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+		"VisionDaytimeRange"		"0"
+		"VisionNighttimeRange"		"0"
+	}	
+    "npc_dota_donate_item_illusion"
+    {
+		"BaseClass"					"npc_dota_creature"
+		"Model"						"models/creeps/lane_creeps/creep_bad_ranged/lane_dire_ranged.vmdl"
+		"SoundSet"					"Creep_Bad_Range"
+		"ModelScale" 				"1"
+		"Level"						"5"
+		"ArmorPhysical"				"0"
+		"MagicalResistance"			"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_RANGED_ATTACK"
+		"AttackDamageMin"			"21"
+		"AttackDamageMax"			"26"
+		"AttackDamageType"			"DAMAGE_TYPE_ArmorPhysical"
+		"AttackRate"				"1"
+		"AttackAnimationPoint"		"0.5"
+		"AttackAcquisitionRange"	"600"
+		"AttackRange"				"500"
+		"ProjectileModel"			"particles/base_attacks/ranged_badguy.vpcf"
+		"ProjectileSpeed"			"900"
+		"BoundsHullName"			"DOTA_HULL_SIZE_SMALL"
+		"RingRadius"				"45"
+		"HealthBarOffset"			"150"
+		"MovementCapabilities"		"DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"				"325"
+		"MovementTurnRate"			"0.5"
+		"StatusHealth"				"1"
+		"StatusHealthRegen"			"0"
+		"StatusMana"				"1"
+		"StatusManaRegen"			"0"
+		"TeamName"					"DOTA_TEAM_BADGUYS"
+		"UnitRelationshipClass"		"DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+		"VisionDaytimeRange"		"0"
+		"VisionNighttimeRange"		"0"
+    }
+    "npc_dota_skeleton_unit"
+    {
+        "BaseClass"                    "npc_dota_base_additive"
+        "Model"                        "models/skeleton_aoe.vmdl"
+        "MinimapIcon"                   "minimap_ping_skullbones"
+        "MinimapIconSize"               "500"
+    }
+    "models/heads/head_custom.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/head_custom.vmdl"
+    }
+    "models/wings_test.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/wings_test.vmdl"
+    }
+    "models/brood_legs.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/brood_legs.vmdl"
+    }
+    "models/siren_legs.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/siren_legs.vmdl"
+    }
+    "models/hands/pudge_arm.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/pudge_arm.vmdl"
+    }
+    "models/heads/1.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/1.vmdl"
+    }
+    "models/heads/2.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/2.vmdl"
+    }
+    "models/heads/3.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/3.vmdl"
+    }
+    "models/heads/4.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/4.vmdl"
+    }
+    "models/heads/5.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/5.vmdl"
+    }
+    "models/heads/6.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/6.vmdl"
+    }
+    "models/heads/7.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/7.vmdl"
+    }
+    "models/heads/8.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/8.vmdl"
+    }
+    "models/heads/9.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/9.vmdl"
+    }
+    "models/heads/10.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/10.vmdl"
+    }
+    "models/heads/11.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/11.vmdl"
+    }
+    "models/heads/12.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/12.vmdl"
+    }
+    "models/heads/13.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/13.vmdl"
+    }
+    "models/heads/14.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/14.vmdl"
+    }
+    "models/heads/15.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/15.vmdl"
+    }
+    "models/heads/16.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/16.vmdl"
+    }
+    "models/heads/17.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/17.vmdl"
+    }
+    "models/heads/18.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/18.vmdl"
+    }
+    "models/heads/19.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/19.vmdl"
+    }
+    "models/heads/20.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/20.vmdl"
+    }
+    "models/heads/21.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/21.vmdl"
+    }
+    "models/heads/22.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/22.vmdl"
+    }
+    "models/heads/23.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/23.vmdl"
+    }
+    "models/heads/24.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/24.vmdl"
+    }
+    "models/heads/25.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/25.vmdl"
+    }
+    "models/heads/26.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/26.vmdl"
+    }
+    "models/heads/27.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/27.vmdl"
+    }
+    "models/heads/28.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/28.vmdl"
+    }
+    "models/heads/29.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/29.vmdl"
+    }
+    "models/heads/30.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/30.vmdl"
+    }
+    "models/heads/31.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/31.vmdl"
+    }
+    "models/heads/32.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/32.vmdl"
+    }
+    "models/heads/33.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/33.vmdl"
+    }
+    "models/heads/34.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/34.vmdl"
+    }
+    "models/heads/35.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/35.vmdl"
+    }
+    "models/heads/36.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/36.vmdl"
+    }
+    "models/heads/37.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/37.vmdl"
+    }
+    "models/heads/38.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/heads/38.vmdl"
+    }
+    "models/hands/1.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/1.vmdl"
+    }
+    "models/hands/2.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/2.vmdl"
+    }
+    "models/hands/3.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/3.vmdl"
+    }
+    "models/hands/4.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/4.vmdl"
+    }
+    "models/hands/5.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/5.vmdl"
+    }
+    "models/hands/6.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/6.vmdl"
+    }
+    "models/others/32.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/others/32.vmdl"
+    }
+    "models/hands/8.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/8.vmdl"
+    }
+    "models/hands/9.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/9.vmdl"
+    }
+    "models/hands/10.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/10.vmdl"
+    }
+    "models/hands/11.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/11.vmdl"
+    }
+    "models/hands/12.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/12.vmdl"
+    }
+    "models/hands/13.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/13.vmdl"
+    }
+    "models/hands/14.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/14.vmdl"
+    }
+    "models/hands/15.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/15.vmdl"
+    }
+    "models/hands/16.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/16.vmdl"
+    }
+    "models/hands/17.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/17.vmdl"
+    }
+    "models/hands/18.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/hands/18.vmdl"
+    }
+    "models/wings/1.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/wings/1.vmdl"
+    }
+    "models/wings/2.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/wings/2.vmdl"
+    }
+    "models/wings/3.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/wings/3.vmdl"
+    }
+    "models/wings/4.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/wings/4.vmdl"
+    }
+    "models/wings/5.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/wings/5.vmdl"
+    }
+    "models/wings/6.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/wings/6.vmdl"
+    }
+    "models/wings/7.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/wings/7.vmdl"
+    }
+    "models/wings/8.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/wings/8.vmdl"
+    }
+    "models/wings/9.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/wings/9.vmdl"
+    }
+    "models/legs/centaur.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/centaur.vmdl"
+    }
+    "models/legs/magnus.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/magnus.vmdl"
+    }
+    "models/legs/sand_king.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/sand_king.vmdl"
+    }
+    "models/legs/slardar.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/slardar.vmdl"
+    }
+    "models/legs/tiny.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/tiny.vmdl"
+    }
+    "models/legs/treant.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/treant.vmdl"
+    }
+    "models/legs/venomancer.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/venomancer.vmdl"
+    }
+    "models/legs/weaver.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/weaver.vmdl"
+    }
+    "models/jugg_legs.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/jugg_legs.vmdl"
+    }
+    "models/legs/dazzle.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/dazzle.vmdl"
+    }
+    "models/legs/drow.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/drow.vmdl"
+    }
+    "models/legs/primal.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/primal.vmdl"
+    }
+    "models/legs/prophet.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/prophet.vmdl"
+    }
+    "models/legs/qop.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/qop.vmdl"
+    }
+    "models/legs/shredder.vmdl"
+    {
+        "BaseClass"                    "npc_dota_creature"
+        "Model"                        "models/legs/shredder.vmdl"
+    }
+    "models/others/1.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/1.vmdl"
+    }
+    "models/others/2.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/2.vmdl"
+    }
+    "models/others/3.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/3.vmdl"
+    }
+    "models/others/4.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/4.vmdl"
+    }
+    "models/others/5.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/5.vmdl"
+    }
+    "models/others/6.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/6.vmdl"
+    }
+    "models/others/7.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/7.vmdl"
+    }
+    "models/others/8.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/8.vmdl"
+    }
+    "models/others/9.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/9.vmdl"
+    }
+    "models/others/10.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/10.vmdl"
+    }
+    "models/others/11.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/11.vmdl"
+    }
+    "models/others/12.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/12.vmdl"
+    }
+    "models/others/13.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/13.vmdl"
+    }
+    "models/others/14.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/14.vmdl"
+    }
+    "models/others/15.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/15.vmdl"
+    }
+    "models/others/16.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/16.vmdl"
+    }
+    "models/others/17.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/17.vmdl"
+    }
+    "models/others/18.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/18.vmdl"
+    }
+    "models/others/19.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/19.vmdl"
+    }
+    "models/others/20.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/20.vmdl"
+    }
+    "models/others/21.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/21.vmdl"
+    }
+    "models/others/22.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/22.vmdl"
+    }
+    "models/others/23.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/23.vmdl"
+    }
+    "models/others/24.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/24.vmdl"
+    }
+    "models/others/25.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/25.vmdl"
+    }
+    "models/others/26.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/26.vmdl"
+    }
+    "models/others/27.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/27.vmdl"
+    }
+    "models/others/28.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/28.vmdl"
+    }
+    "models/others/29.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/29.vmdl"
+    }
+    "models/others/30.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/30.vmdl"
+    }
+    "models/legs/1.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/legs/1.vmdl"
+    }
+    "models/legs/2.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/legs/2.vmdl"
+    }
+    "models/legs/3.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/legs/3.vmdl"
+    }
+    "models/legs/4.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/legs/4.vmdl"
+    }
+    "models/legs/5.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/legs/5.vmdl"
+    }
+    "models/legs/6.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/legs/6.vmdl"
+    }
+    "models/legs/7.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/legs/7.vmdl"
+    }
+    "models/legs/8.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/legs/8.vmdl"
+    }
+    "models/legs/9.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/legs/9.vmdl"
+    }
+    "models/legs/10.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/legs/10.vmdl"
+    }
+    "models/legs/11.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/legs/11.vmdl"
+    }
+    "models/legs/12.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/legs/12.vmdl"
+    }
+    "models/legs/13.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/legs/13.vmdl"
+    }
+
+    "models/hands/19.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/hands/19.vmdl"
+    }
+    "models/hands/20.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/hands/20.vmdl"
+    }
+    "models/hands/21.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/hands/21.vmdl"
+    }
+    "models/hands/22.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/hands/22.vmdl"
+    }
+    "models/hands/23.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/hands/23.vmdl"
+    }
+    "models/hands/24.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/hands/24.vmdl"
+    }
+    "models/hands/25.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/hands/25.vmdl"
+    }
+    "models/hands/26.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/hands/26.vmdl"
+    }
+    "models/hands/27.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/hands/27.vmdl"
+    }
+    "models/hands/28.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/hands/28.vmdl"
+    }
+    "models/hands/29.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/hands/29.vmdl"
+    }
+    "models/hands/30.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/hands/30.vmdl"
+    }
+    "models/hands/31.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/hands/31.vmdl"
+    }
+    "models/others/33.vmdl"
+    {
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/others/33.vmdl"
+    }
+}

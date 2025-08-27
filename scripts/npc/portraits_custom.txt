@@ -1,0 +1,2721 @@
+"Portraits"
+{
+	"Version"		"1"
+	"PreferModelNames"		"1"
+	"DefaultActivity"		"ACT_DOTA_CAPTURE"
+	"CannotChangeActivity"		"1"
+    "models/others/33.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		    "59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+	"models/heads/head_custom.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/1.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 -10"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/2.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/3.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 -10"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/4.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/5.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/6.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/7.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/8.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/9.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+        
+    "models/heads/10.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/11.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/12.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/13.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/14.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 20"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/15.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/16.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/17.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/18.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"220 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/19.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/20.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/21.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/22.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/23.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/24.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/25.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/26.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/27.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/28.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/29.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/30.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/31.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/32.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 -20"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/33.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/34.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/35.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/36.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/37.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/heads/38.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"100 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/wings_test.vmdl"
+	{
+"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+	
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+
+        "models/wings/1.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+	
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/wings/2.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+	
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/wings/3.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+	
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/wings/4.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+	
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/wings/5.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+	
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/wings/6.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+	
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/wings/7.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+	
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/wings/8.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+	
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/wings/9.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+	
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+
+    "models/brood_legs.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"250 0 40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "40"
+			}
+		}
+	}
+    "models/siren_legs.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/jugg_legs.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 70"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+    
+    "models/legs/centaur.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 70"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+    "models/legs/dazzle.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 70"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/legs/drow.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 70"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/legs/primal.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 70"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/legs/prophet.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 70"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/legs/qop.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 70"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/legs/shredder.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 70"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+    "models/legs/magnus.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/legs/sand_king.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "60"
+			}
+		}
+	}
+    "models/legs/slardar.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/legs/tiny.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "60"
+			}
+		}
+	}
+    "models/legs/treant.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "40"
+			}
+		}
+	}
+    "models/legs/venomancer.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/legs/weaver.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 0 40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "60"
+			}
+		}
+	}
+    "models/hands/pudge_arm.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 40 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+
+    "models/hands/1.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 70 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "40"
+			}
+		}
+	}
+    "models/hands/2.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 10 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/hands/3.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 40 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/hands/4.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 40 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/hands/5.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 50 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "60"
+			}
+		}
+	}
+    "models/hands/6.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 40 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/others/32.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 20 10"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "20"
+			}
+		}
+	}
+    "models/hands/8.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 20 -10"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "35"
+			}
+		}
+	}
+    "models/hands/9.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 20 -30"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+        
+    "models/hands/10.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 10 -20"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "40"
+			}
+		}
+	}
+    "models/hands/11.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 40 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/hands/12.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 40 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+    "models/hands/13.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 20 -20"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/hands/14.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"160 10 -20"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "40"
+			}
+		}
+	}
+    "models/hands/15.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 40 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/hands/16.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 40 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+    "models/hands/17.vmdl"
+	{
+        		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 40 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+    "models/hands/18.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 40 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+    "models/hands/19.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 40 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "40"
+			}
+		}
+	}
+	"models/hands/20.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 20 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+	"models/hands/21.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 20 10"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+	"models/hands/22.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 30 -20"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/hands/23.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 20 -20"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "40"
+			}
+		}
+	}
+	"models/hands/24.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 10 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+	"models/hands/25.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 20 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "40"
+			}
+		}
+	}
+	"models/hands/26.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 40 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "40"
+			}
+		}
+	}
+	"models/hands/27.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 10 -10"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "20"
+			}
+		}
+	}
+	"models/hands/28.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 10 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "35"
+			}
+		}
+	}
+	"models/hands/29.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 40 -40"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/hands/30.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 20 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "40"
+			}
+		}
+	}
+    "models/hands/31.vmdl"
+	{
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"200 20 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "40"
+			}
+		}
+	}
+    	"models/others/1.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/2.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/3.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/4.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/5.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+	"models/others/6.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "30"
+			}
+		}
+	}
+	"models/others/7.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/8.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/9.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/10.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+		"models/others/11.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/12.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/13.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/14.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/15.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/16.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/17.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/18.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/19.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/20.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+		"models/others/21.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/22.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/23.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/24.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/25.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/26.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/27.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/28.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/29.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+	"models/others/30.vmdl"
+	{
+		"PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+		"PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+		"PortraitLightFOV"		"59.071999"
+		"PortraitLightDistance"		"376.160004"
+		"PortraitLightColor"		"255 255 255"
+		//"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+		"cameras"
+		{
+			"default"
+			{
+			"PortraitPosition"		"160 0 0"
+				"PortraitAngles"		"0 -180 0"
+				"PortraitFOV"		    "50"
+			}
+		}
+	}
+    "models/legs/1.vmdl"
+    {
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+        "PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+        "PortraitLightFOV"		"59.071999"
+        "PortraitLightDistance"		"376.160004"
+        "PortraitLightColor"		"255 255 255"
+        //"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"		"160 0 50"
+                "PortraitAngles"		"0 -180 0"
+                "PortraitFOV"		    "50"
+            }
+        }
+    }
+    "models/legs/2.vmdl"
+    {
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+        "PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+        "PortraitLightFOV"		"59.071999"
+        "PortraitLightDistance"		"376.160004"
+        "PortraitLightColor"		"255 255 255"
+        //"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"		"160 0 50"
+                "PortraitAngles"		"0 -180 0"
+                "PortraitFOV"		    "50"
+            }
+        }
+    }
+    "models/legs/3.vmdl"
+    {
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+        "PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+        "PortraitLightFOV"		"59.071999"
+        "PortraitLightDistance"		"376.160004"
+        "PortraitLightColor"		"255 255 255"
+        //"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"		"160 0 50"
+                "PortraitAngles"		"0 -180 0"
+                "PortraitFOV"		    "50"
+            }
+        }
+    }
+    "models/legs/4.vmdl"
+    {
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+        "PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+        "PortraitLightFOV"		"59.071999"
+        "PortraitLightDistance"		"376.160004"
+        "PortraitLightColor"		"255 255 255"
+        //"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"		"160 0 50"
+                "PortraitAngles"		"0 -180 0"
+                "PortraitFOV"		    "50"
+            }
+        }
+    }
+    "models/legs/5.vmdl"
+    {
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+        "PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+        "PortraitLightFOV"		"59.071999"
+        "PortraitLightDistance"		"376.160004"
+        "PortraitLightColor"		"255 255 255"
+        //"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"		"160 0 50"
+                "PortraitAngles"		"0 -180 0"
+                "PortraitFOV"		    "50"
+            }
+        }
+    }
+    "models/legs/6.vmdl"
+    {
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+        "PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+        "PortraitLightFOV"		"59.071999"
+        "PortraitLightDistance"		"376.160004"
+        "PortraitLightColor"		"255 255 255"
+        //"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"		"160 0 50"
+                "PortraitAngles"		"0 -180 0"
+                "PortraitFOV"		    "50"
+            }
+        }
+    }
+    "models/legs/7.vmdl"
+    {
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+        "PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+        "PortraitLightFOV"		"59.071999"
+        "PortraitLightDistance"		"376.160004"
+        "PortraitLightColor"		"255 255 255"
+        //"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"		"160 0 50"
+                "PortraitAngles"		"0 -180 0"
+                "PortraitFOV"		    "50"
+            }
+        }
+    }
+    "models/legs/8.vmdl"
+    {
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+        "PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+        "PortraitLightFOV"		"59.071999"
+        "PortraitLightDistance"		"376.160004"
+        "PortraitLightColor"		"255 255 255"
+        //"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"		"160 0 50"
+                "PortraitAngles"		"0 -180 0"
+                "PortraitFOV"		    "50"
+            }
+        }
+    }
+    "models/legs/9.vmdl"
+    {
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+        "PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+        "PortraitLightFOV"		"59.071999"
+        "PortraitLightDistance"		"376.160004"
+        "PortraitLightColor"		"255 255 255"
+        //"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"		"160 0 50"
+                "PortraitAngles"		"0 -180 0"
+                "PortraitFOV"		    "50"
+            }
+        }
+    }
+    "models/legs/10.vmdl"
+    {
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+        "PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+        "PortraitLightFOV"		"59.071999"
+        "PortraitLightDistance"		"376.160004"
+        "PortraitLightColor"		"255 255 255"
+        //"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"		"160 0 50"
+                "PortraitAngles"		"0 -180 0"
+                "PortraitFOV"		    "50"
+            }
+        }
+    }
+    "models/legs/11.vmdl"
+    {
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+        "PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+        "PortraitLightFOV"		"59.071999"
+        "PortraitLightDistance"		"376.160004"
+        "PortraitLightColor"		"255 255 255"
+        //"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"		"160 0 50"
+                "PortraitAngles"		"0 -180 0"
+                "PortraitFOV"		    "50"
+            }
+        }
+    }
+    "models/legs/12.vmdl"
+    {
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+        "PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+        "PortraitLightFOV"		"59.071999"
+        "PortraitLightDistance"		"376.160004"
+        "PortraitLightColor"		"255 255 255"
+        //"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"		"160 0 50"
+                "PortraitAngles"		"0 -180 0"
+                "PortraitFOV"		    "50"
+            }
+        }
+    }
+    "models/legs/13.vmdl"
+    {
+        "PortraitLightScale"		"2.899000"
+        "PortraitLightPosition"		"197.147705 154.302979 366.527832"
+        "PortraitLightAngles"		"38.887703 -136.248688 178.485458"
+        "PortraitLightFOV"		"59.071999"
+        "PortraitLightDistance"		"376.160004"
+        "PortraitLightColor"		"255 255 255"
+        //"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_bluesky_gyro.vmat"
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"		"160 0 50"
+                "PortraitAngles"		"0 -180 0"
+                "PortraitFOV"		    "50"
+            }
+        }
+    }
+}

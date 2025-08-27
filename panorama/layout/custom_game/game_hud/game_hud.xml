@@ -1,0 +1,41 @@
+<!-- xml reconstructed by Source 2 Viewer 14.1.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/layout/custom_game/game_hud/game_hud.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/layout/custom_game/scripts/util.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/game_hud/game_hud.vjs_c" />
+	</scripts>
+	<Panel style="width:100%;height:100%;" hittest="false">
+		<Panel id="WeatherBlock" class="WeatherBlock" hittest="false">
+			<Panel id="WeatherBackGround" class="WeatherBackGround">
+				<Panel class="PlayerEditorTimeIcon" />
+				<Label class="PlayerEditorTimeLabel" id="PlayerEditorTimeLabel" text="5:00" />
+			</Panel>
+		</Panel>
+		<Panel class="KillsCounterLine" id="KillsCounterLine">
+			<Panel class="ButtonWithInfoKillCounter" id="ButtonWithInfoKillCounter" />
+			<Panel class="KillCounterLineBG">
+				<Panel class="KillsCounterLineBack" id="KillsCounterLineBack" />
+				<Label id="KillsCounterLineBackNumber" text="0 / 0" />
+			</Panel>
+		</Panel>
+		<Panel class="TalentDNKButton" id="TalentDNKButton">
+			<Panel class="ButtonImageActivate" />
+			<Label class="ButtonLabelDNK" id="DNKCounter" text="1000" />
+		</Panel>
+		<Panel class="GameTimer" id="GameTimerCustom">
+			<Panel class="TimerDefaultGame" id="TimerDefaultGame">
+				<Panel class="arena_game_timer_sun_glow" />
+				<Panel class="SunIcon" id="SunIcon" />
+				<Label class="GameTimerLabel" id="GameTimerLabel" text="00:00" />
+			</Panel>
+		</Panel>
+		<Panel hittest="false" id="Notifications" class="Notifications" />
+		<Panel hittest="false" id="GameHints" class="GameHints">
+			<Panel class="HintInfo" id="HintInfo" />
+		</Panel>
+	</Panel>
+</root>

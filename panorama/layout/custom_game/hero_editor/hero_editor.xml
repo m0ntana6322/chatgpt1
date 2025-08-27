@@ -1,0 +1,95 @@
+<!-- xml reconstructed by Source 2 Viewer 14.1.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/layout/custom_game/hero_editor/hero_editor.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/layout/custom_game/scripts/util.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/hero_editor/editor_util.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/hero_editor/hero_editor.vjs_c" />
+	</scripts>
+	<Panel hittest="false" style="width:100%;height:100%;">
+		<Panel hittest="false" class="ControlSystem" id="ControlSystem" style="width:50px;height:50px;align:center center;margin-bottom: 35%;" />
+		<Panel hittest="false" class="EditorMenu" id="EditorMenu">
+			<Panel class="EditorSelectedEditor">
+				<Panel class="BGItemsList" />
+				<Panel class="AnotherButtons">
+					<Panel class="DNKCounterPanel" id="DNKCounterPanel">
+						<Panel class="DnkCenter">
+							<Panel class="DnkImagePanel">
+								<Panel class="DNKImage" />
+							</Panel>
+							<Panel class="DNKCounterPanelEditor">
+								<Label text="0" id="DNKCounter" />
+							</Panel>
+						</Panel>
+					</Panel>
+					<Panel class="DNKTimer" id="DNKTimerPanel">
+						<Panel class="TimePanelBG">
+							<Panel class="TimePanelBGImage" />
+						</Panel>
+						<Panel class="TimePanelBGTimer">
+							<Label text="0:00" id="DNKTimer" />
+						</Panel>
+					</Panel>
+					<Panel class="InformationPanel" id="InformationPanel">
+						<Panel class="InformationIconBG">
+							<Panel class="InformationIcon" />
+						</Panel>
+					</Panel>
+				</Panel>
+				<Panel class="CollectionsList" id="CollectionsList">
+					<Panel class="CollectionButton SelectedCollection" onactivate="ChangeColletion(0)">
+						<Label text="#editor_category_1" />
+					</Panel>
+					<Panel class="CollectionButton" onactivate="ChangeColletion(1)">
+						<Label text="#editor_category_2" />
+					</Panel>
+					<Panel class="CollectionButton" onactivate="ChangeColletion(2)">
+						<Label text="#editor_category_3" />
+					</Panel>
+					<Panel class="CollectionButton" onactivate="ChangeColletion(3)">
+						<Label text="#editor_category_4" />
+					</Panel>
+					<Panel class="CollectionButton" onactivate="ChangeColletion(4)">
+						<Label text="#editor_category_5" />
+					</Panel>
+				</Panel>
+				<Panel class="CategoryInformation">
+					<Panel class="CategoryInfoIcon" />
+					<Label class="CategoryInfoLabel" id="CategoryInfoLabel" text="SimpleText" />
+				</Panel>
+				<Panel class="ItemsList" id="ItemsList" />
+				<Panel class="AbilitiesListPanelMain">
+					<Label class="ChooseAbilitiyLabel" text="#meepo_spore_select_your_abilities" />
+					<Panel class="AbilitiesPanel">
+						<Panel class="AbilitiesList" id="AbilitiesList" />
+					</Panel>
+				</Panel>
+				<Panel class="PlayersReadyOrNot">
+					<Panel class="PlayersList" id="PlayersList" />
+					<Panel class="CloseEditorButtonOff" id="CloseEditorButtonOff" onactivate="CloseEditorOff();">
+						<Label text="#hero_editor_button_unready" />
+					</Panel>
+					<Panel class="CloseEditorButton" id="CloseEditorButton" onactivate="CloseEditor();">
+						<Label text="#hero_editor_button_ready" />
+					</Panel>
+				</Panel>
+			</Panel>
+			<Panel class="TrashCan" id="TrashCan" />
+		</Panel>
+		<Panel class="HeroModelSettings" id="HeroModelSettings">
+			<Panel class="ArrowRotateModelLeft" onactivate="ButtonSwapDirection(1);">
+				<Panel class="ArrowIcon" />
+			</Panel>
+			<Panel class="ButtonLockedItems" id="ButtonLockedItems" onactivate="LockUnlockItems();">
+				<Panel class="ButtonLockedItemsIcon" />
+			</Panel>
+			<Panel class="ArrowRotateModelRight" onactivate="ButtonSwapDirection(2);">
+				<Panel class="ArrowIcon" />
+			</Panel>
+		</Panel>
+		<Panel hittest="false" class="FullBlackScreen Visible" id="FullBlackScreen" />
+	</Panel>
+</root>

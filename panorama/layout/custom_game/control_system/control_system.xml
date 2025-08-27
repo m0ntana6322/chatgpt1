@@ -1,0 +1,58 @@
+<!-- xml reconstructed by Source 2 Viewer 14.1.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/layout/custom_game/control_system/control_system.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/layout/custom_game/scripts/util.vjs_c" />
+		<include src="s2r://panorama/scripts/util.vts_c" />
+		<include src="s2r://panorama/layout/custom_game/control_system/test.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/control_system/control_system.vjs_c" />
+	</scripts>
+	<Panel hittest="false" style="width:100%;height:100%;">
+		<Panel hittest="false" class="ControlSystem" id="ControlSystem" style="width:50px;height:50px;align:center center;margin-bottom: 35%;" />
+		<Panel hittest="false" class="EditorMenu" id="EditorMenu">
+			<Panel class="EditorSelectedEditor">
+				<Panel class="CollectionsList" id="CollectionsList">
+					<Panel class="CollectionButton SelectedCollection" onactivate="ChangeColletion(0)">
+						<Label text="Голова" />
+					</Panel>
+					<Panel class="CollectionButton" onactivate="ChangeColletion(1)">
+						<Label text="Руки" />
+					</Panel>
+					<Panel class="CollectionButton" onactivate="ChangeColletion(2)">
+						<Label text="Ноги" />
+					</Panel>
+					<Panel class="CollectionButton" onactivate="ChangeColletion(3)">
+						<Label text="Крылья" />
+					</Panel>
+					<Panel class="CollectionButton" onactivate="ChangeColletion(4)">
+						<Label text="Прочее" />
+					</Panel>
+				</Panel>
+				<Panel class="ItemsList" id="ItemsList" />
+			</Panel>
+			<Panel class="TrashCan" id="TrashCan" />
+			<Panel class="DNKCounterPanel">
+				<Panel class="DnkCenter">
+					<Panel class="DNKImage" />
+					<Label text="0" id="DNKCounter" />
+				</Panel>
+			</Panel>
+			<Panel class="DNKTimer">
+				<Label text="0:00" id="DNKTimer" />
+			</Panel>
+			<Panel class="PlayersReadyOrNot">
+				<Panel class="PlayersList" id="PlayersList" />
+				<Panel class="CloseEditorButton" id="CloseEditorButton" onactivate="CloseEditor();">
+					<Label text="Готов" />
+				</Panel>
+			</Panel>
+			<Panel class="AbilitiesPanel">
+				<Panel class="AbilitiesList" id="AbilitiesList" />
+			</Panel>
+		</Panel>
+		<Panel hittest="false" class="FullBlackScreen Visible" id="FullBlackScreen" />
+	</Panel>
+</root>

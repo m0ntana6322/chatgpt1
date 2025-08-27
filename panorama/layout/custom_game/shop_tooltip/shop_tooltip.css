@@ -1,0 +1,182 @@
+/* Prettified by Source 2 Viewer 14.1.0.0 - https://valveresourceformat.github.io */
+
+#Contents
+{
+	padding: 0px;
+	border-radius: 5px;
+	background-color: gradient( linear, 0% 0%, 100% 50%, from( #12171f ), to( #050609 ) );
+	border: 1px solid white;
+	border-brush: gradient(radial, 0% 0%, 2% 10%, 100% 100%, from(rgba(93, 141, 231, 0.795)), to(rgba(2, 117, 224, 0.164)));
+}
+
+.StatsPanel
+{
+	width: 450px;
+	flow-children: down;
+}
+
+.statsHeader
+{
+	width: 100%;
+	height: 40px;
+	background-color: gradient( linear, 0% 0%, 100% 50%, from( #4b6cb7 ), to( #182848 ) );
+	border: 1px solid rgba(255, 255, 255, 0.06);
+	box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.statsHeader Label
+{
+	font-size: 18px;
+	color: rgb(255, 255, 255);
+	text-align: center;
+	font-weight: bold;
+	text-transform: uppercase;
+	align: center center;
+	text-shadow: 0px 0px 6px 2 rgb(0, 0, 0);
+}
+
+.StatsList
+{
+	flow-children: down;
+	padding: 10px;
+}
+
+.StatsLine
+{
+	flow-children: right;
+}
+
+.StatsLineEffects
+{
+	padding: 5px;
+}
+
+.StatsIcon
+{
+	width: 20px;
+	height: 20px;
+	vertical-align: center;
+	margin-right: 10px;
+	visibility: collapse;
+}
+
+.StatsIconNo
+{
+	width: 20px;
+	height: 20px;
+	opacity: 0;
+	visibility: collapse;
+}
+
+.StatsNumber
+{
+	vertical-align: center;
+	margin-right: 5px;
+	color: white;
+	font-weight: semi-bold;
+}
+
+.StatsName
+{
+	vertical-align: center;
+}
+
+.AbilitiesList
+{
+	flow-children: right;
+}
+
+.NewAbilityPanel
+{
+	margin: 10px;
+	margin-right: 0px;
+	flow-children: right;
+	background-color: gradient( radial, 0% 0%, 0% 0%, 140% 100%, from( #202833e4 ), to( #06080e ) );
+	border: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.DOTAAbilityImageCustom
+{
+	width: 42px;
+	height: 42px;
+	box-shadow: 0px 4px 16px -2px rgba(0, 0, 0, 0.4);
+	border: 1.5px solid white;
+	border-brush: gradient(radial, 0% 0%, 2% 10%, 100% 100%, from(rgba(12, 119, 207, 0.795)), to(rgba(2, 91, 224, 0.164)));
+}
+
+#EffectsChild
+{
+	visibility: collapse;
+}
+
+#AbilitiesChild
+{
+	visibility: collapse;
+}
+
+#BonusesChild
+{
+	visibility: collapse;
+}
+
+.NewEffectPanel
+{
+	width: 100%;
+	box-shadow: 0px 4px 16px -2px rgba(0, 0, 0, 0.4);
+	border: 1.5px solid white;
+	border-brush: gradient(radial, 0% 0%, 2% 10%, 100% 100%, from(rgba(12, 119, 207, 0.795)), to(rgba(2, 91, 224, 0.164)));
+	border-left: 0px;
+	border-right: 0px;
+}
+
+.EffectLabel
+{
+	color: rgb(255, 255, 255);
+	text-shadow: 0px 0px 6px 2 rgb(0, 0, 0);
+	font-weight: semi-bold;
+	padding-left: 10px;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 5px;
+}
+
+.EffectsList
+{
+	width: 100%;
+	flow-children: down;
+}
+
+.ReachLevelNeed
+{
+	width: 100%;
+	height: 40px;
+	box-shadow: 0px 4px 16px -2px rgba(73, 16, 16, 0.4);
+	border: 1.5px solid white;
+	border-brush: gradient(radial, 0% 0%, 2% 10%, 100% 100%, from(rgba(255, 0, 0, 0.795)), to(rgba(224, 2, 2, 0.164)));
+}
+
+.ReachLevelNeed Label
+{
+	color: rgb(255, 149, 149);
+	text-shadow: 0px 0px 6px 2 rgb(0, 0, 0);
+	font-weight: semi-bold;
+	padding-left: 10px;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-right: 5px;
+}
+
+.IsPurple .statsHeader
+{
+	background-color: gradient( linear, 0% 0%, 100% 50%, from( #744bb7 ), to( #2e1848 ) );
+	border: 1px solid rgba(255, 255, 255, 0.06);
+	box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.IsImmortal .statsHeader
+{
+	background-color: gradient( linear, 0% 0%, 100% 50%, from( #e4ae39 ), to( #483f18 ) );
+	border: 1px solid rgba(255, 255, 255, 0.06);
+	box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.3);
+}
+

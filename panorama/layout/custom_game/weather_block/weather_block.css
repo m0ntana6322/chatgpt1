@@ -1,0 +1,126 @@
+/* Prettified by Source 2 Viewer 14.1.0.0 - https://valveresourceformat.github.io */
+
+.WeatherBlock
+{
+	vertical-align: bottom;
+	z-index: -1;
+	margin-bottom: 165px;
+	margin-left: 244px;
+}
+
+.WeatherBackGround
+{
+	z-index: 10;
+	width: 68px;
+	height: 75px;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("s2r://panorama/images/hud/reborn/roshan_timer_bg_psd.vtex");
+}
+
+.MinimapExtraLarge .WeatherBlock
+{
+	margin-left: 280px;
+	margin-bottom: 165px;
+}
+
+.MinimapExtraExtraLarge .WeatherBlock
+{
+	margin-left: 420px;
+}
+
+.HIDE_ACTION_PANEL .WeatherBlock
+{
+	visibility: collapse;
+}
+
+.PlayerEditorTimeIcon
+{
+	width: 42px;
+	height: 42px;
+	margin-left: 6px;
+	margin-top: 8px;
+	background-image: url("s2r://panorama/images/dnk4_png.vtex");
+	background-size: 100%;
+}
+
+.PlayerEditorTimeLabel
+{
+	font-weight: semi-bold;
+	color: white;
+	font-size: 14px;
+	margin-right: 16px;
+	margin-top: 42px;
+	horizontal-align: center;
+	text-align: center;
+	vertical-align: center;
+	text-shadow: 0px 0px 4px 2 black;
+}
+
+.TalentDNKButton
+{
+	vertical-align:bottom;
+	margin-bottom:19px;
+	margin-right:4px;
+	margin-left: 4px;
+	flow-children: down;
+}
+
+.ButtonImageActivate
+{
+	margin-bottom: -6px;
+	width: 52px;
+	height: 52px;
+	border-radius:62px;
+	background-image: url("s2r://panorama/images/dnk3_png.vtex");
+	background-size: 100%;
+	saturation: 1;
+	brightness: 0.5;
+}
+
+.ButtonLabelDNK
+{
+	width: 52px;
+	height: 18px;
+	padding-left: 4px;
+	padding-right: 4px;
+	border-radius: 6px;
+	background-color: rgba(0, 0, 0, 0.95);
+	margin-top: 3px;
+	color: rgb(255, 217, 0);
+	font-size: 16px;
+	font-weight: semi-bold;
+	horizontal-align: center;
+	text-align: center;
+	vertical-align: center;
+	text-overflow: shrink;
+}
+
+.ButtonImageActivate:hover
+{
+	brightness: 1;
+	animation-name:lvlup2;
+	animation-duration:2s;
+	animation-timing-function: linear;
+	animation-iteration-count: infinite;
+}
+
+@keyframes 'lvlup2'
+{
+	0%
+	{
+		box-shadow: rgba(234,190,16,1) 0px 0px 4px 1px;
+	}
+	
+	50%
+	{
+		box-shadow: rgba(234,190,16,0.2) 0px 0px 1px 1px;
+	}
+	
+	100%
+	{
+		box-shadow: rgba(234,190,16,1) 0px 0px 4px 1px;
+	}
+	
+}
+

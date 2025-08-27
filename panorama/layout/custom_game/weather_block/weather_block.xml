@@ -1,0 +1,23 @@
+<!-- xml reconstructed by Source 2 Viewer 14.1.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/layout/custom_game/weather_block/weather_block.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/layout/custom_game/scripts/util.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/weather_block/weather_block.vjs_c" />
+	</scripts>
+	<Panel style="width:100%;height:100%;" hittest="false">
+		<Panel id="WeatherBlock" class="WeatherBlock" hittest="false">
+			<Panel id="WeatherBackGround" class="WeatherBackGround">
+				<Panel class="PlayerEditorTimeIcon" />
+				<Label class="PlayerEditorTimeLabel" id="PlayerEditorTimeLabel" text="5:00" />
+			</Panel>
+		</Panel>
+		<Panel class="TalentDNKButton" id="TalentDNKButton">
+			<Panel class="ButtonImageActivate" />
+			<Label class="ButtonLabelDNK" id="DNKCounter" text="1000" />
+		</Panel>
+	</Panel>
+</root>

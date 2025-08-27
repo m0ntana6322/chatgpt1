@@ -1,0 +1,1 @@
+//$("#TestPanel").BLoadLayout("file://{resources}/layout/hud/dota_hud_loadout_2022.xml", true, false)

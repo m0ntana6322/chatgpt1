@@ -1,0 +1,17 @@
+<!-- xml reconstructed by Source 2 Viewer 14.1.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/layout/custom_game/meepo_stages/meepo_stages.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/layout/custom_game/scripts/util.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/meepo_stages/meepo_stages.vjs_c" />
+	</scripts>
+	<Panel hittest="false" style="width:100%;height:100%;">
+		<Panel id="TimerStage" class="TimerStage">
+			<Label class="TimerStageLabel" text="Время до редактирования:" />
+			<Label class="TimerStageLabel" id="TimerStageLabel" text="00:00" />
+		</Panel>
+	</Panel>
+</root>

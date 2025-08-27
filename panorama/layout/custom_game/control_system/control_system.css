@@ -1,0 +1,503 @@
+/* Prettified by Source 2 Viewer 14.1.0.0 - https://valveresourceformat.github.io */
+
+.FullBlackScreen
+{
+	width: 100%;
+	height: 100%;
+	background-color: black;
+	opacity: 0;
+	transition-property: opacity;
+	transition-duration: 1s;
+}
+
+.FullBlackScreen.Visible
+{
+	opacity: 1;
+}
+
+.EditorMenu
+{
+	width: 100%;
+	height: 100%;
+	opacity: 0;
+	transition-property: opacity;
+	transition-duration: 0.6s;
+}
+
+.EditorOpen
+{
+	opacity: 1;
+}
+
+#ModelBackground
+{
+	width: 600px;
+	height: 700px;
+	background-color: red;
+	border: 1px solid red;
+}
+
+#ModelBackgroundWK
+{
+	width: 600px;
+	height: 700px;
+	background-color: red;
+	border: 1px solid red;
+	horizontal-align: center;
+	opacity: 0;
+}
+
+.EditorSelectedEditor
+{
+	width: 750px;
+	height: 560px;
+	margin-left: 75px;
+	margin-top: 140px;
+	background-color: gradient( radial, 0% 0%, 0% 0%, 140% 100%, from( #202833e4 ), to( #06080e ) );
+	border: 1px solid rgba(255, 255, 255, 0.02);
+	box-shadow: 0px -4px 40px rgba(0, 0, 0, 0.5);
+	border-radius: 10px;
+	border-bottom-right-radius: 0px;
+	border-bottom-left-radius: 0px;
+	flow-children: down;
+}
+
+.CollectionsList
+{
+	width: 100%;
+	height: 44px;
+	background-color: gradient( linear, 0% 0%, 0% 100%, from( #434f5e5e ), to( #17191f86 ) );
+	box-shadow: inset 0px -1px 1px rgba(0, 0, 0, 0.2);
+	border-bottom: 1px solid rgb(63, 69, 102);
+	flow-children: right;
+}
+
+.ItemsList
+{
+	height: 100%;
+	horizontal-align: center;
+	box-shadow: inset 0px 1px 0px rgba(238, 245, 255, 0.02);
+	flow-children: right-wrap;
+	overflow: squish scroll;
+	padding-top: 10px;
+	padding-bottom: 5px;
+	padding-right: 0px;
+}
+
+.CollectionButton
+{
+	width: 150px;
+	height: 100%;
+	border-top: 1px solid rgba(255, 255, 255, 0.015);
+	border-bottom: 1px solid rgba(0, 0, 0, 0.4);
+	background-color: gradient( linear, 0% 0%, 100% 50%, from( #12171f ), to( #050609 ) );
+	border-right: 1px solid rgb(63, 69, 102);
+	transition-property: background-color;
+	transition-duration: 0.2s;
+}
+
+.CollectionButton Label
+{
+	color: #B0BCC2;
+	font-size: 24px;
+	font-weight: bold;
+	align: center center;
+	font-weight: semi-bold;
+}
+
+.SelectedCollection.CollectionButton
+{
+	background-color: gradient( linear, 0% 0%, 100% 50%, from( #2c4e85 ), to( #485c92 ) );
+}
+
+.SelectedCollection.CollectionButton Label
+{
+	color: rgb(255, 255, 255);
+	text-shadow: 0px 0px 6px 2 rgb(0, 0, 0);
+}
+
+.CollectionButton:hover
+{
+	background-color: gradient( linear, 0% 0%, 100% 50%, from( #2c4e85 ), to( #485c92 ) );
+}
+
+.CollectionButton:hover Label
+{
+	color: rgb(255, 255, 255);
+	text-shadow: 0px 0px 6px 2 rgb(0, 0, 0);
+}
+
+.CollectionItemEmpty
+{
+	width: 145px;
+	height: 145px;
+	margin-right: 15px;
+	margin-left: 15px;
+	margin-bottom: 20px;
+	border: 1px solid rgb(166, 179, 216);
+	border-radius: 20px;
+	border: 1.5px solid white;
+	border-brush: gradient(radial, 0% 0%, 2% 10%, 100% 100%, from(rgba(166, 179, 216, 0.795)), to(rgba(166, 179, 216, 0.164)));
+	opacity: 0;
+}
+
+.CollectionItem
+{
+	width: 145px;
+	height: 145px;
+	margin-right: 15px;
+	margin-left: 15px;
+	margin-bottom: 20px;
+	border: 1px solid rgb(166, 179, 216);
+	border-radius: 20px;
+	border: 1.5px solid white;
+	border-brush: gradient(radial, 0% 0%, 2% 10%, 100% 100%, from(rgba(166, 179, 216, 0.795)), to(rgba(166, 179, 216, 0.164)));
+}
+
+.CollectionItemImage
+{
+	width: 100%;
+	height: 100%;
+	transition-property: transform, pre-transform-scale2d;
+	transition-duration: 0.1s;
+	pre-transform-scale2d: 0.8;
+}
+
+.CollectionItem:hover .CollectionItemImage
+{
+	pre-transform-scale2d: 1;
+}
+
+.CollectionItemIndex
+{
+	width: 100%;
+	height: 100%;
+	ignore-parent-flow: true;
+}
+
+.CollectionItemLabel
+{
+	text-transform: uppercase;
+	font-weight: semi-bold;
+	color: white;
+	font-size: 8px;
+	vertical-align: top;
+	margin-top: 5px;
+	horizontal-align: center;
+}
+
+.PlayersReadyOrNot
+{
+	width: 750px;
+	height: 150px;
+	margin-left: 75px;
+	margin-bottom: 140px;
+	vertical-align: bottom;
+	background-color: gradient( radial, 0% 0%, 0% 0%, 140% 100%, from( #202833e4 ), to( #06080e ) );
+	border: 1px solid rgba(255, 255, 255, 0.02);
+	box-shadow: 0px -4px 40px rgba(0, 0, 0, 0.5);
+	flow-children: down;
+}
+
+.CloseEditorButton
+{
+	width: 330px;
+	height: 49px;
+	horizontal-align: center;
+	vertical-align: bottom;
+	margin-bottom: 20px;
+	padding: 4px 12px 4px 12px;
+	background-color: gradient(linear, 0% 0%, 0% 100%, from(#5a615ecc), to(#879695cc));
+	background-color: gradient(linear, 0% 0%, 0% 100%, from(#5aa15e), to(#87d69533));
+	background-image: url("s2r://panorama/images/backgrounds/background_play_button_2x_png.vtex");
+	background-size: 328px 50px;
+	box-shadow: fill #002a6644 1px 1px 8px 1px;
+	border-top: 1px solid #ffffff44;
+	border-right: 1px solid #00000088;
+	border-left: 1px solid #ffffff44;
+	border-bottom: 1px solid #00000088;
+	opacity: 1;
+	transition-property: box-shadow, background-color, opacity, transform;
+	transition-delay: 0s;
+	transition-duration: 0.2s;
+	transition-timing-function: ease-in-out;
+}
+
+.CloseEditorButton:hover
+{
+	box-shadow: fill #414f4daa 0px 0px 8px 0px;
+	brightness: 1.2;
+}
+
+.CloseEditorButton:active
+{
+	background-color: gradient(linear, 0% 0%, 0% 100%, from(#5a615e), to(#ffffff));
+}
+
+.CloseEditorButton Label
+{
+	margin-top: 2px;
+	horizontal-align: center;
+	font-size: 28px;
+	font-weight: bold;
+	color: white;
+	text-transform: uppercase;
+	letter-spacing: 3px;
+	text-align: center;
+	height: 40px;
+	text-overflow: shrink;
+	text-shadow: 0px 0px 5px #000000;
+	transition-property: color;
+	transition-delay: 0s;
+	transition-duration: 0.2s;
+}
+
+.PlayersList
+{
+	horizontal-align: center;
+	margin-top: 15px;
+	flow-children: right;
+}
+
+.player_panel_avatar
+{
+	width: 48px;
+	height: 48px;
+	margin-right: 5px;
+	margin-left: 5px;
+	border: 1px solid black;
+	box-shadow: 0px 0px 10px 1px rgba(255, 0, 0, 0.5);
+}
+
+.player_panel_avatar.IsReady
+{
+	box-shadow: 0px 0px 10px 1px rgba(72, 255, 0, 0.5);
+}
+
+.DNKCounterPanel
+{
+	background-color: gradient( radial, 0% 0%, 0% 0%, 140% 100%, from( #202833e4 ), to( #06080e ) );
+	border: 1px solid rgba(255, 255, 255, 0.02);
+	box-shadow: 0px -4px 40px rgba(0, 0, 0, 0.5);
+	width: 150px;
+	height: 50px;
+	margin-left: 75px;
+	margin-bottom: 330px;
+	border-bottom-right-radius: 10px;
+	border-bottom-left-radius: 10px;
+	vertical-align: bottom;
+	margin-left: 675px;
+}
+
+.DnkCenter
+{
+	align: center center;
+	flow-children: right;
+}
+
+.DnkCenter Label
+{
+	margin-top: 0px;
+	font-size: 30;
+	font-weight: bold;
+	align: center center;
+	color: #B0BCC2;
+}
+
+.DNKImage
+{
+	width: 28px;
+	height: 28px;
+	vertical-align: center;
+	border-radius: 100%;
+	margin-right: 5px;
+	background-image: url("s2r://panorama/images/dnk3_png.vtex");
+	background-size: 100%;
+}
+
+.DNKTimer
+{
+	background-color: gradient( radial, 0% 0%, 0% 0%, 140% 100%, from( #202833e4 ), to( #06080e ) );
+	border: 1px solid rgba(255, 255, 255, 0.02);
+	box-shadow: 0px -4px 40px rgba(0, 0, 0, 0.5);
+	width: 150px;
+	height: 50px;
+	margin-left: 75px;
+	margin-bottom: 330px;
+	border-bottom-right-radius: 10px;
+	border-bottom-left-radius: 10px;
+	vertical-align: bottom;
+	margin-left: 75px;
+}
+
+.DNKTimer Label
+{
+	margin-top: 0px;
+	font-size: 30;
+	font-weight: bold;
+	align: center center;
+	color: #B0BCC2;
+}
+
+.item_price_icon
+{
+	width: 16px;
+	height: 16px;
+	border-radius: 100%;
+	margin-right: 5px;
+	background-image: url("s2r://panorama/images/dota_plus/currency_icon_png.vtex");
+	background-size: 100%;
+	background-image: url("s2r://panorama/images/dnk3_png.vtex");
+	background-size: 100%;
+	vertical-align: center;
+}
+
+.item_price_panel
+{
+	horizontal-align: center;
+	z-index: 5;
+	width: 100%;
+	height: 20px;
+	margin-bottom: -1px;
+	background-color: gradient( radial, 0% 0%, 0% 0%, 140% 100%, from( #3c633fe4 ), to( #394615 ) );
+	vertical-align: bottom;
+}
+
+.item_price_background
+{
+	flow-children: right;
+	align: center center;
+}
+
+.item_price
+{
+	font-size: 16;
+	font-weight: bold;
+	align: center center;
+	color: #c2ecc8;
+}
+
+.CollectionItem:hover
+{
+	border: 1.5px solid rgb(85, 255, 7);
+}
+
+.NODNK.CollectionItem
+{
+	border: 1.5px solid rgb(255, 7, 7);
+}
+
+.NODNK .item_price_panel
+{
+	background-color: gradient( radial, 0% 0%, 0% 0%, 140% 100%, from( #633c3ce4 ), to( #461515 ) );
+}
+
+.NODNK .item_price
+{
+	font-size: 16;
+	font-weight: bold;
+	align: center center;
+	color: #ecc2c2;
+}
+
+.TrashCan
+{
+	background-color: gradient( radial, 0% 0%, 0% 0%, 140% 100%, from( #202833e4 ), to( #06080e ) );
+	border: 1px solid rgba(255, 255, 255, 0.02);
+	box-shadow: 0px -4px 40px rgba(0, 0, 0, 0.5);
+	width: 120px;
+	height: 515px;
+	margin-top: 185px;
+	margin-left: 825px;
+	border-top-right-radius: 10px;
+	border-bottom-right-radius: 10px;
+	padding-top: 10px;
+	flow-children: down;
+	overflow: squish scroll;
+}
+
+.TrashCanItem
+{
+	width: 80px;
+	height: 80px;
+	border: 1px solid rgb(255, 45, 38);
+	horizontal-align: center;
+	margin-bottom: 10px;
+	border-radius: 5px;
+}
+
+.IsAttached
+{
+	border: 1px solid rgb(67, 236, 67);
+}
+
+.CrossItemCancel
+{
+	width: 20px;
+	height: 20px;
+	background-image: url("s2r://panorama/images/control_icons/x_close_grey_psd.vtex");
+	background-size: 100% 100%;
+	wash-color: rgb(255, 0, 0);
+	img-shadow: 0px 0px 1px 3 black;
+	horizontal-align: right;
+	margin: 4px;
+}
+
+.CrossItemCancel:hover
+{
+	brightness: 2;
+}
+
+.AbilitiesPanel
+{
+	horizontal-align: right;
+	vertical-align: bottom;
+	margin-bottom: 140px;
+	margin-right: 400px;
+}
+
+.AbilitiesList
+{
+	flow-children: right;
+	vertical-align: bottom;
+}
+
+.AbilityPanel
+{
+	height: 64px;
+	width: 64px;
+	margin: 5px;
+	context-menu-position: top;
+}
+
+.AbilityButton
+{
+	width: 100%;
+	vertical-align: bottom;
+}
+
+.AbilityImage
+{
+	width: 64px;
+	height: 64px;
+	box-shadow: 0px 0px 8px 1px rgba(0, 0, 0, 1);
+	border: 1.5px solid white;
+	border-brush: gradient(radial, 0% 0%, 2% 10%, 100% 100%, from(rgba(12, 136, 207, 0.795)), to(rgba(2, 172, 224, 0.164)));
+	transition-duration: 0.1s;
+	border-radius: 5px;
+	z-index: 10;
+}
+
+.AbilityImage:hover
+{
+	brightness: 2;
+}
+
+.Panel_Full_Abilities
+{
+	width: 64px;
+	height: 64px;
+	z-index: -1;
+	margin-bottom: 128px;
+}
+

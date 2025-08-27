@@ -1,0 +1,1 @@
+custom_bonus_3 = class({})

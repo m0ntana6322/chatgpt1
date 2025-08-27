@@ -1,0 +1,13 @@
+<!-- xml reconstructed by Source 2 Viewer 14.1.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<scripts>
+		<include src="s2r://panorama/layout/custom_game/scripts/util.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/scripts/custom_ui_manifest.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/scripts/top_heroes_fix.vjs_c" />
+	</scripts>
+	<Panel>
+		<CustomUIElement type="Hud" layoutfile="s2r://panorama/layout/custom_game/game_hud/game_hud.vxml_c" />
+		<CustomUIElement type="Hud" layoutfile="s2r://panorama/layout/custom_game/hero_editor/hero_editor.vxml_c" />
+		<CustomUIElement type="Hud" layoutfile="s2r://panorama/layout/custom_game/editor_alert_top_heroes/editor_alert_top_heroes.vxml_c" />
+	</Panel>
+</root>

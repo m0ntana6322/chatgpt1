@@ -1,0 +1,86 @@
+"DOTAAbilities"
+{
+    "empty_0_custom"
+    {
+        "BaseClass"                     "ability_datadriven"
+        "AbilityTextureName"            "rubick_empty1"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "MaxLevel"                      "1"
+    }
+    "empty_1_custom"
+    {
+        "BaseClass"                     "ability_datadriven"
+        "AbilityTextureName"            "rubick_empty1"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "MaxLevel"                      "1"
+    }
+    "empty_2_custom"
+    {
+        "BaseClass"                     "ability_datadriven"
+        "AbilityTextureName"            "rubick_empty1"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "MaxLevel"                      "1"
+    }
+    "empty_3_custom"
+    {
+        "BaseClass"                     "ability_datadriven"
+        "AbilityTextureName"            "rubick_empty1"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "MaxLevel"                      "1"
+    }
+    "empty_4_custom"
+    {
+        "BaseClass"                     "ability_datadriven"
+        "AbilityTextureName"            "rubick_empty1"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "MaxLevel"                      "1"
+    }
+    "empty_5_custom"
+    {
+        "BaseClass"                     "ability_datadriven"
+        "AbilityTextureName"            "rubick_empty1"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "MaxLevel"                      "1"
+    }
+    "editor_start"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/editor_start"
+        "AbilityBehavior"			    "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_CHANNELLED"
+        "IsOnCastBar"                   "0"
+        "MaxLevel"					    "1"
+        "AbilityTextureName"			"dnk"
+        "AbilityChannelTime"            "3"
+    }
+    "doom_bringer_devour"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK"
+	}
+    "custom_bonus_1"
+	{
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/custom_bonus_1"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS | DOTA_ABILITY_BEHAVIOR_INNATE_UI"
+		"MaxLevel"						"1"
+	}
+    "custom_bonus_2"
+	{
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/custom_bonus_2"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS | DOTA_ABILITY_BEHAVIOR_INNATE_UI"
+		"MaxLevel"						"1"
+	}
+    "custom_bonus_3"
+	{
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/custom_bonus_3"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS | DOTA_ABILITY_BEHAVIOR_INNATE_UI"
+		"MaxLevel"						"1"
+	}
+}

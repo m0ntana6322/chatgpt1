@@ -1,0 +1,74 @@
+/* Prettified by Source 2 Viewer 14.1.0.0 - https://valveresourceformat.github.io */
+
+#Contents
+{
+	padding: 0px;
+	z-index: 10;
+	border-radius: 5px;
+	background-color: gradient( linear, 0% 0%, 100% 50%, from( #12171f ), to( #050609 ) );
+	border: 1px solid white;
+	border-brush: gradient(radial, 0% 0%, 2% 10%, 100% 100%, from(rgba(93, 141, 231, 0.795)), to(rgba(2, 117, 224, 0.164)));
+}
+
+.ability_selection_tooltp
+{
+	flow-children: down;
+}
+
+.AbilitySelectionBody
+{
+	width: 300px;
+	flow-children: down;
+}
+
+.AbilitySelectionList
+{
+	flow-children: right-wrap;
+	horizontal-align: center;
+}
+
+.AbilityButton
+{
+	width: 64px;
+	height: 64px;
+	margin: 5px;
+	transition-property: pre-transform-scale2d;
+	transition-duration: 0.1s;
+}
+
+.AbilityButton:hover
+{
+	pre-transform-scale2d: 0.95;
+}
+
+.AbilityImage
+{
+	width: 64px;
+	height: 64px;
+	border: 1.5px solid white;
+	border-brush: gradient(radial, 0% 0%, 2% 10%, 100% 100%, from(rgba(12, 136, 207, 0.795)), to(rgba(2, 172, 224, 0.164)));
+	transition-duration: 0.1s;
+	border-radius: 5px;
+	z-index: 10;
+}
+
+.AbilitySelectionHeader
+{
+	width: 100%;
+	height: 40px;
+	background-color: gradient( linear, 0% 0%, 100% 50%, from( #4b6cb7 ), to( #182848 ) );
+	border: 1px solid rgba(255, 255, 255, 0.06);
+	box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.AbilitySelectionHeader Label
+{
+	font-size: 18px;
+	color: rgb(255, 255, 255);
+	text-align: center;
+	font-weight: bold;
+	text-transform: uppercase;
+	align: center center;
+	text-shadow: 0px 0px 6px 2 rgb(0, 0, 0);
+}
+
